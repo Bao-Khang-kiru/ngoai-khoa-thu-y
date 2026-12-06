@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Thi Ngoại Khoa Thú Y (NKTY) — 86 Câu Trắc Nghiệm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Clinical Navigation Bar -->
+    <header class="topbar" role="banner">
+      <div class="topbar-inner">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 5v14M5 12h14" />
+            </svg>
+          </div>
+          <div class="brand-text">
+            <h1>Ngoại Khoa Thú Y <span class="brand-tag">NKTY</span></h1>
+            <p>Đề cương ôn thi 86 câu · Chuẩn đáp án &amp; giải thích</p>
+          </div>
+        </div>
+
+        <nav class="mode-tabs" role="tablist" aria-label="Chế độ ôn tập">
+          <button class="mode-tab active" role="tab" aria-selected="true" data-mode="practice">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 11l3 3L22 4" /><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+            </svg>
+            <span>Luyện tập</span>
+          </button>
+          <button class="mode-tab" role="tab" aria-selected="false" data-mode="exam">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="13" r="8" /><path d="M12 9v4l2 2" /><path d="M5 3L2 6" /><path d="M22 6l-3-3" />
+            </svg>
+            <span>Thi thử</span>
+          </button>
+          <button class="mode-tab" role="tab" aria-selected="false" data-mode="flashcard">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 10h18" />
+            </svg>
+            <span>Flashcard</span>
+          </button>
+          <button class="mode-tab" role="tab" aria-selected="false" data-mode="bank">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" /><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+            </svg>
+            <span>Ngân hàng</span>
+          </button>
+        </nav>
+
+        <div class="topbar-actions">
+          <div class="mastery-pill" title="Tiến độ trả lời đúng trong chế độ Luyện tập">
+            <span class="mastery-dot"></span>
+            <span id="global-mastery-text">0/86 đúng</span>
+          </div>
+          <button class="btn-ghost-sm" id="btn-open-reset" title="Đặt lại tiến độ ôn tập">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" />
+            </svg>
+            <span class="hide-sm">Đặt lại</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dynamic Workspace -->
+    <main class="main-container" id="main-content">
+      <!-- Populated dynamically by app.js -->
+    </main>
+  </div>
+
+  <!-- Clean Inline Modal for Confirmation (No native confirm/alert) -->
+  <div class="modal-backdrop hidden" id="confirm-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-icon" id="modal-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10" /><path d="M12 8v4" /><path d="M12 16h.01" />
+        </svg>
+      </div>
+      <h3 id="modal-title">Xác nhận</h3>
+      <p id="modal-message"></p>
+      <div class="modal-actions">
+        <button class="btn-secondary" id="modal-cancel">Hủy</button>
+        <button class="btn-primary" id="modal-confirm">Đồng ý</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
